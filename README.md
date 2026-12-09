@@ -8,6 +8,11 @@
 [![Location](https://img.shields.io/badge/Location-Valladolid%2C%20Spain-1D4ED8?style=flat-square&logo=googlemaps&logoColor=white)](https://www.google.com/maps/search/?api=1&query=Valladolid%2C%20Spain)
 [![Focus](https://img.shields.io/badge/Focus-Python%20Backend-0EA5E9?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 
+[![FastAPI CI](https://github.com/fergodoii94/fastapi-task-manager/actions/workflows/ci-cd.yml/badge.svg?branch=main)](https://github.com/fergodoii94/fastapi-task-manager/actions/workflows/ci-cd.yml)
+[![E-commerce CI](https://github.com/fergodoii94/ecommerce-backend-api/actions/workflows/ci-cd.yml/badge.svg?branch=main)](https://github.com/fergodoii94/ecommerce-backend-api/actions/workflows/ci-cd.yml)
+[![JWT CI](https://github.com/fergodoii94/jwt-auth-system/actions/workflows/ci-cd.yml/badge.svg?branch=main)](https://github.com/fergodoii94/jwt-auth-system/actions/workflows/ci-cd.yml)
+[![WebSocket CI](https://github.com/fergodoii94/websocket-chat-app/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/fergodoii94/websocket-chat-app/actions/workflows/ci.yml)
+
 </div>
 
 ## About
