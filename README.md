@@ -13,6 +13,8 @@
 [![JWT CI](https://github.com/fergodoii94/jwt-auth-system/actions/workflows/ci-cd.yml/badge.svg?branch=main)](https://github.com/fergodoii94/jwt-auth-system/actions/workflows/ci-cd.yml)
 [![WebSocket CI](https://github.com/fergodoii94/websocket-chat-app/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/fergodoii94/websocket-chat-app/actions/workflows/ci.yml)
 
+[![FastAPI security PR](https://img.shields.io/badge/PR-%233%20security%20hardening-8957e5?style=flat-square&logo=github)](https://github.com/fergodoii94/fastapi-task-manager/pull/3) — open for review; latest CI run passed.
+
 </div>
 
 ## About
